@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_AUDUSD_AUDUSD_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_AUDUSD_AUDUSD_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 6351,
+  "row_count": 7912,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 90
   },
   "last_candle": {
-    "time": 1796639100,
-    "Time": "2026-12-07T10:25:00.000000000Z",
-    "open": 0.66004,
-    "high": 0.66004,
-    "low": 0.66,
-    "close": 0.66,
+    "time": 1796734260,
+    "Time": "2026-12-08T12:51:00.000000000Z",
+    "open": 0.65719,
+    "high": 0.65719,
+    "low": 0.65719,
+    "close": 0.65719,
     "volume": 2
   },
   "csv_file": "OANDA_AUDUSD_AUDUSD_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 6351,
+  "csv_row_count": 7912,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 90
   },
   "csv_last_candle": {
-    "time": 1796639100,
-    "Time": "2026-12-07T10:25:00.000000000Z",
-    "open": 0.66004,
-    "high": 0.66004,
-    "low": 0.66,
-    "close": 0.66,
+    "time": 1796734260,
+    "Time": "2026-12-08T12:51:00.000000000Z",
+    "open": 0.65719,
+    "high": 0.65719,
+    "low": 0.65719,
+    "close": 0.65719,
     "volume": 2
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-07T10:26:23.000000000Z",
-  "generated_at": "2026-12-07T10:26:23.000000000Z",
+  "verified_at": "2026-12-08T12:52:30.000000000Z",
+  "generated_at": "2026-12-08T12:52:30.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-04T21:54:00Z",
-        "to": "2026-12-07T10:26:00Z",
+        "from": "2026-12-07T10:20:00Z",
+        "to": "2026-12-08T12:52:00Z",
         "code": 200,
         "msg": "OK"
       }
